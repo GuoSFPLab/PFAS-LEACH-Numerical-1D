@@ -13,12 +13,16 @@ All packages are binary-only (no source code).
 
 | OS | Package folder | Executable |
 |---|---|---|
-| Windows | `Examples_Windows` | `bin/ESTCP-PFAS-LEACH-Numerical-1D.exe` |
+| Windows x64 | `Examples_Windows` | `bin/ESTCP-PFAS-LEACH-Numerical-1D.exe` |
 | Linux x86_64 | `Examples_Linux` | `bin/ESTCP-PFAS-LEACH-Numerical-1D` |
 | macOS Apple Silicon | `Examples_MacOS_arm64` | `bin/ESTCP-PFAS-LEACH-Numerical-1D` |
 | macOS Intel | `Examples_MacOS_x86_64` | `bin/ESTCP-PFAS-LEACH-Numerical-1D` |
 
-For macOS, check architecture first:
+- Windows x64 requires Windows 10 or later. [Windows runtime notes](Examples_Windows/RUNTIME.txt)
+- Linux x86_64 requires glibc 2.34 or later and `libgfortran.so.5`. [Linux runtime notes](Examples_Linux/RUNTIME.txt)
+- The macOS builds require macOS 15 or later and the Homebrew GCC 15 runtime.
+
+Use `uname -m` to choose a macOS package.
 
 ```bash
 uname -m
@@ -29,12 +33,9 @@ uname -m
 
 ## 2) Standard folder layout
 
-Each package has:
+The root `README.md` and [model license](LICENSE) cover all four platforms.
 
-- `bin/` (model executable)
-- `Exp1/`, `Exp2/`, `Exp3/` (example cases)
-- `LICENSE`
-- `README.md`
+Each platform folder contains the model executable in `bin/` and the `Exp1/`, `Exp2/`, and `Exp3/` example cases.
 
 Each example case (`Exp*`) has:
 
@@ -192,6 +193,12 @@ pip install pandas matplotlib
 
 - Minor corrections to the method to calculate Aaw;
 - Improved accuracy and efficiency of the Aaw-theta Table.
+
+### 2026-12-02
+
+- Updated surface boundary conditions, ponding, and coupled water-PFAS time stepping.
+- Corrected initial PFAS mass partitioning and capped the groundwater mixing zone at the saturated aquifer thickness.
+- Rebuilt all four platform executables and regenerated the Exp1-3 reference outputs for each build.
 
 ## 10) License and contact
 
