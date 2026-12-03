@@ -1,0 +1,10 @@
+ESTCP-PFAS-LEACH-Numerical-1D (Tier 2)
+Linux x86_64 runtime
+
+This build uses the distribution's GNU Fortran runtime library libgfortran.so.5
+and glibc. The runtime package is called libgfortran5 on Ubuntu.
+If the executable bit was lost during download, from this package directory run:
+
+    chmod +x bin/ESTCP-PFAS-LEACH-Numerical-1D
+
+Open an example directory and run bash Run.sh.
