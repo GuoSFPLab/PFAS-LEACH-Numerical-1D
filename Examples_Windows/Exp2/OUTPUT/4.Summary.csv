@@ -1,6 +1,6 @@
 Total days,          5.00, day
 Length of 1D domain,         10.00, cm
 Number of numerical cells,   20, -
-CPU COST = ,               0.109, seconds
-        or ,             0.00182, minutes
-        or ,           0.0000304, hours
+CPU COST = ,               0.281, seconds
+        or ,             0.00469, minutes
+        or ,           0.0000781, hours

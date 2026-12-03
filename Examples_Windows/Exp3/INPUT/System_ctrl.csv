@@ -15,3 +15,4 @@ Tol_th,1.00E-08,cm^3/cm^3
 Tol_h,1.00E-08,cm
 Tol_C,1.00E-10,mg/cm^3
 GW_dilution_on,T,T/F
+Saturated_specific_storage,1.00E-06,1/cm
