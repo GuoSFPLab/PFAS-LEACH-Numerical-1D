@@ -1,0 +1,18 @@
+ESTCP-PFAS-LEACH-Numerical-1D (Tier 2)
+Windows x64 single-executable build
+
+Start Run.bat from an example folder. The executable uses the standard
+Windows system libraries and the Universal CRT built into Windows 10 and later.
+GNU Fortran runtime code is statically linked into the executable.
+
+Toolchain: GNU Fortran 15.2.0, WinLibs UCRT release 7.
+https://github.com/brechtsanders/winlibs_mingw/releases/tag/15.2.0posix-14.0.0-ucrt-r7
+
+The statically linked GNU libquadmath remains subject to its LGPL terms.
+See runtime-licenses/LGPL-2.1.txt and GNU's static-linking guidance:
+https://gcc.gnu.org/onlinedocs/gfortran/Link-Options.html
+
+The GCC runtime and MinGW-w64 winpthreads license texts are also in
+runtime-licenses/. Upstream sources are available from:
+https://gcc.gnu.org/git/?p=gcc.git;a=tree;hb=refs/tags/releases/gcc-15.2.0
+https://github.com/mingw-w64/mingw-w64/tree/v14.0.0/mingw-w64-libraries/winpthreads
